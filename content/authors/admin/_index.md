@@ -1,191 +1,200 @@
 ---
-# Display name
 title: Rahmat Riansyah
-
-# Name pronunciation (optional)
 name_pronunciation: ᨔᨗᨑᨗ ᨊ ᨄᨌᨙ
-
-# Full name (for SEO)
 first_name: Rahmat
 last_name: Riansyah
-
-# Status emoji
 status:
   icon: 🐺
-
-# Is this the primary user of the site?
 superuser: true
-
-# Highlight the author in author lists? (true/false)
 highlight_name: true
-
-# Role/position/tagline
-role: Software Engineering Student
-
-# Organizations/Affiliations to display in Biography blox
+role: Freelance Developer (Web, Android & AI) · Software Engineering Student
 organizations:
   - name: Institut Teknologi Statistika dan Bisnis Muhammadiyah Semarang
     url: https://itesa.ac.id/
-
-# Social network links
-# Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
     url: mailto:rahmatriansyahpkp@gmail.com
     label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/notyour_rr
-  - icon: brands/instagram
-    url: https://www.instagram.com/notyours_rr
-  - icon: brands/github
-    url: https://github.com/RahmatRiansyah
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/rahmat-riansyah8
-
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/RahmatRiansyah
+    label: GitHub
+  - icon: brands/instagram
+    url: https://www.instagram.com/notyours_rr
+    label: Instagram
+  - icon: brands/x
+    url: https://x.com/notyour_rr
+    label: X
+cv_file: ""
 interests:
   - Artificial Intelligence
-  - CyberSecurity
-  - Sport
-
-education:
-  - area: S1 Software Engineering
-    institution: Institut Teknologi Statistika dan Bisnis Muhammadiyah Semarang
-    date_start: 2023-10-07
-    date_end: 
-    summary: |
-      Relevant courses: Learning the systematic processes associated with project design, programming languages, development, testing, maintenance, and software management. Able to maintain high GPAs at both of his studies with many involvements in organizations.
-    button:
-      text: "View Portofolio"
-      url: "https://github.com/RahmatRiansyah"
-  - area: Natural Science
-    institution: SMAN 8 PANGKEP
-    date_start: 2019-06-07
-    date_end: 2022-04-07
-    summary: |
-      GPA: 86.14/100
-
-      Courses included:
-      - Involves fields of study such as mathematics, physics, chemistry, and biology. 
-      - Improve analytical skills data, financial planning, problem solving, scientific research, product development.
-      - Understanding environment
+  - Web & Mobile Development
+  - Cybersecurity
 work:
-  - position: Daily Worker
+  - position: Application & Event Developer (Freelance)
+    company_name: KoenoKoeni Collective (KKC) – Sido Muncul Group
+    date_start: 2026-10-01
+    date_end: ""
+    summary: |
+      - Building the KK Collective app, an HRIS-like system for attendance, Manager on Duty (MOD) and more.
+      - Integrating Google Gemini to power the smart features inside the app.
+      - Developing the AI Marcom platform further for KKC with Meta Graph API integration.
+  - position: Marketing Communication – Harajuku Street Event (Internship)
+    company_name: Queen City Mall – SRGROUP
+    date_start: 2026-09-01
+    date_end: 2026-10-01
+    summary: |
+      - Handled the Harajuku Street event and brought in various communities.
+  - position: Marketing Communication F&B (Internship)
+    company_name: PT Sritama Boga Prima (SBP) – SRGROUP
+    date_start: 2026-07-01
+    date_end: 2026-08-01
+    summary: |
+      - Designed and built AI Marcom, the internal web platform of the SRGROUP Marcom team.
+  - position: Inventory Sorting Staff (Daily Worker)
     company_name: PT Shopee Express
-    company_url: ""
-    company_logo: ""
     date_start: 2024-02-03
     date_end: 2025-03-30
-    summary: |2-
-      • Responsible for the sorting and organizing of goods to ensure delivery efficiency. 
-      • Managed inventory and ensured stock accuracy with the warehouse management system. 
-      • Worked in a team to achieve daily targets and enhance productivity. 
-      • Implemented a sorting system that expedited the packing and shipping process
+    summary: |
+      - Sorted, verified and recorded high-volume goods data accurately in a fast-paced operation.
+      - Matched physical and system data to keep logistics distribution running smoothly.
   - position: Independent Distributor
     company_name: PT Tiens Syariah
-    company_url: ""
-    company_logo: ""
-    date_start: 2016-01-01
-    date_end: 2020-12-31
+    date_start: 2021-10-01
+    date_end: 2022-04-01
     summary: |
-      • Built and maintained a distribution network for halal-certified health products.  
-      • Conducted direct marketing and product sales through personal selling strategies in accordance with Sharia principles. 
-      • Developed communication and negotiation skills to increase sales and expand the network. 
-      • Participated in training and education provided by the company to enhance product knowledge and marketing skills.
+      - Grew a distribution network for health products and strengthened persuasive communication skills.
+leadership:
+  - position: Head of Policy & Public Affairs (Bidang Hikmah & Kebijakan Publik)
+    company_name: PC IMM Kota Semarang
+    date_start: 2026-05-01
+    date_end: ""
+    summary: |
+      - Prepare studies and public policy recommendations on education, youth and organizational governance.
+      - Initiate discussion forums and strategic studies with students across campuses.
+      - Coordinate with leaders and external stakeholders on regional issues and policies.
+  - position: Media Coordinator
+    company_name: BEM PTMAI Zona 4 (Central Java – Yogyakarta)
+    date_start: 2026-01-01
+    date_end: ""
+    summary: |
+      - Manage communication and digital branding for a regional student organization.
+  - position: Student Body President
+    company_name: BEM ITESA Muhammadiyah Semarang
+    date_start: 2025-09-01
+    date_end: 2026-08-01
+    summary: |
+      - Led 20 core officers in running programs reaching around 200–300 students.
+      - Coordinated 5 student activity units and 3 student associations.
+      - Worked with campus leadership on decisions and student policy.
+      - Expanded external networks through collaboration with BEM PTMAI and BEM SERA.
+  - position: Secretary, Commission Deliberation Committee
+    company_name: PK IMM Al-Khawarizmi ITESA Muhammadiyah Semarang
+    date_start: 2024-07-01
+    date_end: 2025-07-01
+    summary: |
+      - Organized and documented committee meetings and discussions.
+education:
+  - area: Bachelor's Degree, Software Engineering
+    institution: Institut Teknologi Statistika dan Bisnis Muhammadiyah Semarang
+    date_start: 2023-10-07
+    date_end: ""
+    summary: |
+      GPA: 3.92/4.00
 
-# Skills
-# Add your own SVG icons to `assets/media/icons/`
+      Relevant courses: software design, programming, testing, maintenance and project management.
+  - area: Natural Science
+    institution: SMAN 8 Pangkep
+    date_start: 2019-06-07
+    date_end: 2022-04-07
+    summary: ""
 skills:
-  - name: Technical Skills
+  - name: Development
     items:
-      - name: Python
-        description: ""
-        percent: 80
+      - name: PHP & Laravel
         icon: code-bracket
-      - name: Data Science
-        description: ""
-        percent: 60
-        icon: chart-bar
-      - name: SQL
-        description: ""
-        percent: 80
+      - name: Python (Flask, FastAPI)
+        icon: code-bracket
+      - name: Kotlin & Android (MVVM)
+        icon: device-phone-mobile
+      - name: Java
+        icon: code-bracket
+      - name: REST API
+        icon: server
+      - name: MySQL & SQLite
         icon: circle-stack
-      - name: C++
-        description: ""
-        percent: 80
-        icon: code-bracket
-      
-  - name: Hobbies
-    color: "#eeac02"
-    color_border: "#f0bf23"
+      - name: Git & GitHub
+        icon: command-line
+      - name: Unit Testing
+        icon: check-circle
+  - name: AI, Data & Communication
     items:
-      - name: FootBall
-        description: ""
-        percent: 100
-        icon: hiking
-      - name: Sport
-        description: ""
-        percent: 100
-        icon: trophy
-      - name: Swimming
-        description: ""
-        percent: 80
-        icon: swimmer
-
+      - name: Gemini API & multi-LLM integration
+        icon: sparkles
+      - name: Machine Learning (CNN)
+        icon: cpu-chip
+      - name: TensorFlow & scikit-learn
+        icon: chart-bar
+      - name: Meta Graph API
+        icon: share
+      - name: Marketing Communication
+        icon: megaphone
+      - name: Event Management
+        icon: calendar
+      - name: Project Management
+        icon: clipboard-document-check
 languages:
-  - name: English
-    percent: 30
+  - name: Indonesian
+    percent: 100
   - name: Makassar
     percent: 75
-
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
+  - name: English
+    percent: 30
 awards:
-  - title: Career Essentials in Generative AI by Microsoft and LinkedIn
-    url: https://drive.google.com/file/d/1EEeoRLPXhAlBGrZxcz90s58ioHE6c1y0/view?usp=sharing
-    date: "2024-05-16"
-    awarder: Microsoft
-    icon: 
-    summary: |
-      I studied the foundational concept of learning path Microsoft Security, Compliance, and Identity Fundamentals: Describe the concepts of security, compliance, and identity
-  - title: Certificate Internasional Bootcamp Data Analyst
-    url: https://drive.google.com/file/d/1i9j2zsAXMeAEmC4yCnkG-ongQ0-TW580/view?usp=sharing
-    date: "2024-05-28"
+  - title: 1st Place, Kickboxing 48 kg
+    awarder: Exhibition Fight
+    date: 2026-11-01
+  - title: Selected as one of 300 Leaders from across Indonesia
+    awarder: Indonesia Future Leader Summit – Kemendiktisaintek
+    date: 2026-01-01
+  - title: Selected Participant, Future Leaders Camp Indonesia
+    awarder: Kemendiktisaintek
+    date: 2025-01-01
+  - title: Participant, Outstanding Student Selection (PILMAPRES)
+    awarder: LLDIKTI 6
+    date: 2025-01-01
+  - title: Top 40 Finalist, Asia Pacific Leader Ambassador
+    awarder: KTT Pemimpin Asia Pasifik
+    date: 2024-01-01
+  - title: 1st Place, Indonesian Science Historycal Olympiad (Mathematics)
+    awarder: Indonesian Youth Festival
+    date: 2024-01-01
+  - title: 2nd Place, Indonesian Science Historycal Olympiad (Indonesian Language)
+    awarder: Indonesian Youth Festival
+    date: 2024-01-01
+  - title: "7th Place, Indonesian Medical Olympiad #3 (Physics)"
+    awarder: Global Youth And Peace Education Movement
+    date: 2024-01-01
+  - title: Career Essentials in Generative AI
+    awarder: Microsoft & LinkedIn
+    date: 2024-05-16
+    certificate_url: https://drive.google.com/file/d/1EEeoRLPXhAlBGrZxcz90s58ioHE6c1y0/view?usp=sharing
+  - title: International Bootcamp Data Analyst
     awarder: SmarPath
-    icon: 
-    summary: |
-      This International Bootcamp in Data Analysis provided a comprehensive overview of data analysis techniques and tools. Throughout the course, I gained hands-on experience in data manipulation, statistical analysis, and data visualization using popular programming languages such as Python and R. 
-      learned:
-      - Data cleaning and preprocessing
-      - Exploratory data analysis (EDA)
-      - Statistical inference and hypothesis testing
-      - Data visualization techniques using libraries like Matplotlib and Seaborn
-      - Introduction to machine learning concepts
-  - title: READY4AI&SECURITY TRAINING
-    url: https://drive.google.com/file/d/1NOwMWab2ArRv0j75pyGVA7szm-_HP9ab/view?usp=drive_link
-    certificate_url: https://drive.google.com/file/d/1NOwMWab2ArRv0j75pyGVA7szm-_HP9ab/view?usp=drive_link
-    date: "2023-01-21"
+    date: 2024-05-28
+    certificate_url: https://drive.google.com/file/d/1i9j2zsAXMeAEmC4yCnkG-ongQ0-TW580/view?usp=sharing
+  - title: READY4AI&SECURITY Training
     awarder: InfraDigital
-    icon: 
-    summary: |
-      Training Hard Skill - Hybrid Learning:
-
-      • Security Principles
-      • Incident Response, Business       Continuity, and Disaster Recovery Concepts
-      • Access Control Concepts
-      • Network Security 
-      
-      Security Operations
-      • SC-900: Describe the concepts of security, compliance, and identity
-      • SC-900: Describe the capabilities of Microsoft Entra ID   
-      • SC-900: Describe the capabilities of Microsoft security solutions SC-900: Describe the capabilities of Microsoft compliance solutions
-      • SC-900: Lab Hands-on 1
-      • SC-900: Lab Hands-on 2
-      • Career Essentials in Generative Al
-      English Class Session
+    date: 2023-01-21
+    certificate_url: https://drive.google.com/file/d/1NOwMWab2ArRv0j75pyGVA7szm-_HP9ab/view?usp=drive_link
 ---
 
 ## About Me
 
-As a software engineering student, I am highly focused on applying advanced technologies to support continued digital evolution. With practical experience in the world of multilevel marketing, I have a deep understanding of the market and how to move products through platforms such as FB Marketplace and Shopee. While continuing to learn, I am looking for freelance opportunities that will broaden my understanding of software engineering and sharpen the communication skills I have mastered.
+I'm a Software Engineering student (GPA 3.92) and freelance developer who builds AI-powered internal business applications, from HRIS and marketing communication platforms to chatbots.
+
+I work with **Laravel, Python (Flask/FastAPI) and Kotlin**, and integrate **Gemini** and the **Meta Graph API**. I combine this with hands-on experience in marketing communication, events and organizational leadership.
+
+I'm open to **freelance and remote work**. Feel free to email me.

@@ -14,8 +14,8 @@ marketing:
     site_type: Person
     local_business_type: ""
     org_name: ""
-    description: "The highly-customizable Hugo Academic theme powered by Hugo Blox Builder. Easily create your personal academic website."
-    twitter: "GetResearchDev"
+    description: "Rahmat Riansyah, freelance developer building web, Android and AI applications with Laravel, Python and Kotlin."
+    twitter: "notyour_rr"
   analytics:
     google_analytics: ""
     baidu_tongji: ""
@@ -35,12 +35,12 @@ header:
     show_search: true
     show_theme_chooser: true
     logo:
-      text: "UAS Pengantar RPL"
+      text: "Rahmat Riansyah"
 
 # Site footer
 footer:
   copyright:
-    notice: "© {2024} Rahmat Riansyah. This work is licensed under {license}."
+    notice: "© {year} Rahmat Riansyah. This work is licensed under {license}."
     license:
       enable: true
       allow_derivatives: false
@@ -49,7 +49,7 @@ footer:
 
 # Localization
 locale:
-  date_format: "Jan 2, 2006"
+  date_format: "Jan 2006"
   time_format: "3:04 PM"
 
 # Site features

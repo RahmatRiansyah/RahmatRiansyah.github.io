@@ -1,0 +1,186 @@
+# Formulir untuk Pages CMS (https://app.pagescms.org)
+media:
+  - name: gambar
+    label: Gambar
+    input: assets/media/uploads
+    output: /uploads
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+  - name: dokumen
+    label: Dokumen (CV, PDF)
+    input: static/uploads
+    output: /uploads
+    extensions: [pdf]
+    rename: safe
+
+settings:
+  content:
+    # Jangan hapus data yang tidak ada di formulir
+    merge: true
+
+content:
+  - name: profil
+    label: Profil & Pengalaman
+    type: file
+    path: content/authors/admin/_index.md
+    fields:
+      - { name: title, label: Nama, type: string, required: true }
+      - { name: role, label: Pekerjaan / tagline, type: string }
+      - { name: body, label: Tentang saya, type: rich-text, options: { media: false } }
+      - name: cv_file
+        label: File CV (PDF)
+        description: Dibuka lewat tombol "Download CV". File ini bisa dilihat semua orang.
+        type: file
+        options: { media: dokumen }
+      - { name: interests, label: Minat, type: string, list: true }
+      - name: work
+        label: Pengalaman kerja
+        description: Urutan di sini sama dengan urutan di website. Taruh yang terbaru paling atas.
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.position} - {fields.company_name}' } }
+        fields: &pengalaman
+          - { name: position, label: Posisi, type: string, required: true }
+          - { name: company_name, label: Perusahaan / organisasi, type: string, required: true }
+          - { name: date_start, label: Mulai, type: date, required: true }
+          - { name: date_end, label: Selesai, description: Kosongkan kalau masih berjalan., type: date, default: "" }
+          - { name: summary, label: Deskripsi, description: Awali tiap poin dengan tanda "-"., type: text }
+      - name: leadership
+        label: Organisasi
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.position} - {fields.company_name}' } }
+        fields: *pengalaman
+      - name: education
+        label: Pendidikan
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.institution}' } }
+        fields:
+          - { name: area, label: Jurusan / gelar, type: string, required: true }
+          - { name: institution, label: Sekolah / kampus, type: string, required: true }
+          - { name: date_start, label: Mulai, type: date, required: true }
+          - { name: date_end, label: Selesai, description: Kosongkan kalau masih berjalan., type: date, default: "" }
+          - { name: summary, label: Deskripsi, type: text }
+      - name: skills
+        label: Keahlian
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.name}' } }
+        fields:
+          - { name: name, label: Nama kelompok, type: string, required: true }
+          - name: items
+            label: Daftar keahlian
+            type: object
+            list: { collapsible: { collapsed: true, summary: '{fields.name}' } }
+            fields:
+              - { name: name, label: Keahlian, type: string, required: true }
+              - name: icon
+                label: Ikon
+                type: select
+                options:
+                  values:
+                    - { value: code-bracket, label: Kode }
+                    - { value: command-line, label: Terminal }
+                    - { value: device-phone-mobile, label: HP }
+                    - { value: server, label: Server }
+                    - { value: circle-stack, label: Database }
+                    - { value: check-circle, label: Centang }
+                    - { value: sparkles, label: AI }
+                    - { value: cpu-chip, label: Chip }
+                    - { value: chart-bar, label: Grafik }
+                    - { value: share, label: Bagikan }
+                    - { value: megaphone, label: Marketing }
+                    - { value: calendar, label: Kalender }
+                    - { value: clipboard-document-check, label: Manajemen }
+      - name: languages
+        label: Bahasa
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Bahasa, type: string, required: true }
+          - { name: percent, label: Tingkat (0-100), type: number, options: { min: 0, max: 100 } }
+      - name: awards
+        label: Penghargaan & sertifikat
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.title}' } }
+        fields:
+          - { name: title, label: Nama, type: string, required: true }
+          - { name: awarder, label: Penyelenggara, type: string, required: true }
+          - { name: date, label: Tanggal, description: Hanya tahunnya yang tampil di website., type: date, required: true }
+          - { name: certificate_url, label: Link sertifikat, type: string }
+      - name: profiles
+        label: Kontak & media sosial
+        type: object
+        list: { collapsible: { collapsed: true, summary: '{fields.label}' } }
+        fields:
+          - { name: label, label: Nama, type: string }
+          - { name: url, label: Link, type: string, required: true }
+          - name: icon
+            label: Ikon
+            type: select
+            options:
+              values:
+                - { value: at-symbol, label: Email }
+                - { value: brands/linkedin, label: LinkedIn }
+                - { value: brands/github, label: GitHub }
+                - { value: brands/instagram, label: Instagram }
+                - { value: brands/x, label: X }
+
+  - name: proyek
+    label: Proyek
+    type: collection
+    path: content/project
+    filename: '{primary}.md'
+    view: &tampilan
+      fields: [title, date, draft]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Judul, type: string, required: true }
+      - { name: summary, label: Ringkasan, description: 1-2 kalimat untuk kartu proyek., type: text }
+      - { name: date, label: Tanggal, type: date, required: true }
+      - &gambar
+        name: image
+        label: Gambar sampul
+        type: object
+        fields:
+          - { name: filename, label: File gambar, type: image, options: { media: gambar } }
+      - { name: tags, label: Teknologi, type: string, list: true }
+      - { name: external_link, label: Link luar, description: Kalau diisi, kartu langsung membuka link ini., type: string }
+      - { name: featured, label: Tampilkan di halaman depan, type: boolean, default: true }
+      - { name: draft, label: Sembunyikan (draf), type: boolean, default: false }
+      - { name: body, label: Penjelasan lengkap, type: rich-text, options: { media: gambar } }
+
+  - name: publikasi
+    label: Publikasi
+    type: collection
+    path: content/publication
+    exclude: [_index.md]
+    filename: '{primary}.md'
+    view: *tampilan
+    fields:
+      - { name: title, label: Judul, type: string, required: true }
+      - { name: authors, label: Penulis, description: Urut sesuai jurnal. Tulis "admin" untuk namamu sendiri., type: string, list: true }
+      - { name: date, label: Tanggal terbit, type: date, required: true }
+      - { name: publication, label: Nama jurnal & edisi, type: string }
+      - { name: doi, label: DOI, description: 'Tanpa https://doi.org/, contoh: 10.30871/jaic.v9i2.9101', type: string }
+      - { name: url_pdf, label: Link PDF, type: string }
+      - { name: abstract, label: Abstrak, type: text }
+      - { name: tags, label: Topik, type: string, list: true }
+      - *gambar
+      - { name: draft, label: Sembunyikan (draf), type: boolean, default: false }
+
+  - name: aktivitas
+    label: Aktivitas / Blog
+    type: collection
+    path: content/post
+    exclude: [_index.md]
+    filename: '{primary}.md'
+    view: *tampilan
+    fields:
+      - { name: title, label: Judul, type: string, required: true }
+      - { name: summary, label: Ringkasan, type: text }
+      - { name: date, label: Tanggal, type: date, required: true }
+      - *gambar
+      - { name: tags, label: Topik, type: string, list: true }
+      - { name: draft, label: Sembunyikan (draf), type: boolean, default: false }
+      - { name: body, label: Isi, type: rich-text, options: { media: gambar, preserve: [hugo-shortcodes] } }

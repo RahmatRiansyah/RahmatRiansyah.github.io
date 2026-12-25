@@ -23,3 +23,8 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  - source: static
+    target: static
+  # Gambar dari Pages CMS juga bisa dipakai di dalam teks
+  - source: assets/media/uploads
+    target: static/uploads
