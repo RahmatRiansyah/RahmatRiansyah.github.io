@@ -27,7 +27,7 @@ profiles:
   - icon: brands/x
     url: https://x.com/notyour_rr
     label: X
-cv_file: ""
+cv_file: "/uploads/cv-rahmat-riansyah.pdf"
 interests:
   - Artificial Intelligence
   - Web & Mobile Development
