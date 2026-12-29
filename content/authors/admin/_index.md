@@ -156,8 +156,8 @@ awards:
   - title: 1st Place, Kickboxing 48 kg
     awarder: Exhibition Fight
     date: 2026-11-01
-  - title: Selected as one of 300 Leaders from across Indonesia
-    awarder: Indonesia Future Leader Summit – Kemendiktisaintek
+  - title: Participant, Indonesia Future Leaders Summit (FLS) 2026
+    awarder: Kemendiktisaintek
     date: 2026-01-01
   - title: Selected Participant, Future Leaders Camp Indonesia
     awarder: Kemendiktisaintek
