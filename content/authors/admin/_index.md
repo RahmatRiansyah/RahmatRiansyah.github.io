@@ -187,7 +187,7 @@ awards:
     certificate_url: https://drive.google.com/file/d/1i9j2zsAXMeAEmC4yCnkG-ongQ0-TW580/view?usp=sharing
   - title: READY4AI&SECURITY Training
     awarder: InfraDigital
-    date: 2023-01-21
+    date: 2024-10-01
     certificate_url: https://drive.google.com/file/d/1NOwMWab2ArRv0j75pyGVA7szm-_HP9ab/view?usp=drive_link
 ---
 
